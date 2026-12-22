@@ -1,0 +1,78 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #f3f5f8;
+}
+.label {
+    -fx-text-fill: #26384a;
+}
+.heading {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+.section-heading {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+.muted {
+    -fx-text-fill: #607286;
+}
+.error {
+    -fx-text-fill: #ad2c2c;
+}
+.panel {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 16px;
+    -fx-border-color: #dce3eb;
+    -fx-border-radius: 10px;
+}
+.text-field, .button {
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px 10px;
+}
+.text-field {
+    -fx-border-color: #cbd5e1;
+    -fx-background-color: white;
+}
+.text-field:focused {
+    -fx-border-color: #2a6f68;
+}
+.button {
+    -fx-background-color: #e9eef4;
+    -fx-text-fill: #243b50;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #dce5ef;
+}
+.primary-button {
+    -fx-background-color: #246c62;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.primary-button:hover {
+    -fx-background-color: #1c574e;
+}
+.delete-button {
+    -fx-text-fill: #a32626;
+    -fx-background-color: #fbecec;
+}
+.delete-button:hover {
+    -fx-background-color: #f5dada;
+}
+.table-view {
+    -fx-border-color: #dce3eb;
+    -fx-background-color: white;
+}
+.table-view .column-header {
+    -fx-background-color: #edf1f5;
+    -fx-padding: 5px;
+}
+.table-row-cell {
+    -fx-cell-size: 39px;
+}
+.table-row-cell:selected {
+    -fx-background-color: #246c62;
+}
